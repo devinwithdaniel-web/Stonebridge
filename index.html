@@ -1,0 +1,1548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Stonebridge Construction | Lagos</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --steel: #1d2024;
+            --org: #f26b1d;
+            --bg: #f4f3f0;
+            --card: #fff;
+            --text: #1d2024;
+            --mute: #5d636b;
+            --line: #dcdad4
+        }
+
+        @media (prefers-color-scheme:dark) {
+            :root {
+                --bg: #14161a;
+                --card: #1d2026;
+                --text: #eeede9;
+                --mute: #a1a6ae;
+                --line: #2d3139
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font: 400 17px/1.7 'Barlow', system-ui, sans-serif
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Barlow Condensed', Impact, sans-serif;
+            font-weight: 700;
+            line-height: 1.05;
+            text-transform: uppercase;
+            letter-spacing: .01em
+        }
+
+        a {
+            color: inherit
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--org);
+            outline-offset: 3px
+        }
+
+        .wrap {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 22px
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 9;
+            background: var(--steel);
+            color: #fff;
+            border-bottom: 4px solid var(--org)
+        }
+
+        header .wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 64px;
+            gap: 12px
+        }
+
+        .logo {
+            font: 700 1.6rem 'Barlow Condensed';
+            text-decoration: none;
+            text-transform: uppercase;
+            white-space: nowrap
+        }
+
+        .logo i {
+            font-style: normal;
+            color: var(--org)
+        }
+
+        nav {
+            display: flex;
+            gap: 2px;
+            overflow-x: auto;
+            font-weight: 500
+        }
+
+        nav a {
+            text-decoration: none;
+            padding: 8px 13px;
+            color: #c7cbd1;
+            white-space: nowrap
+        }
+
+        nav a:hover {
+            color: #fff
+        }
+
+        nav a[aria-current=page] {
+            color: #fff;
+            box-shadow: inset 0 -3px var(--org)
+        }
+
+        @media(max-width:800px) {
+            .logo {
+                display: none
+            }
+        }
+
+        .page {
+            display: none
+        }
+
+        .page.on {
+            display: block
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: var(--org);
+            color: #fff;
+            text-decoration: none;
+            font: 700 1.1rem 'Barlow Condensed';
+            text-transform: uppercase;
+            letter-spacing: .04em;
+            border: 0;
+            cursor: pointer;
+            border-radius: 2px
+        }
+
+        .btn.ghost {
+            background: none;
+            border: 2px solid #8a9099
+        }
+
+        .btns {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap
+        }
+
+        .hero {
+            background: var(--steel);
+            color: #fff;
+            padding: 100px 0 0;
+            overflow: hidden
+        }
+
+        .hero .wrap {
+            display: grid;
+            gap: 40px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            align-items: end
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 9vw, 6.4rem)
+        }
+
+        .hero h1 em {
+            font-style: normal;
+            color: var(--org)
+        }
+
+        .hero p {
+            margin: 22px 0 32px;
+            color: #c7cbd1;
+            font-size: 1.15rem;
+            max-width: 46ch
+        }
+
+        .hero .pic {
+            aspect-ratio: 1;
+            margin: 0;
+            border-radius: 0
+        }
+
+        .stripe {
+            height: 18px;
+            background: repeating-linear-gradient(135deg, var(--org) 0 20px, var(--steel) 20px 40px)
+        }
+
+        .top {
+            background: var(--steel);
+            color: #fff;
+            padding: 70px 0
+        }
+
+        .top h1 {
+            font-size: clamp(2.6rem, 7vw, 4.6rem)
+        }
+
+        .top p {
+            color: #c7cbd1;
+            margin-top: 14px;
+            max-width: 56ch
+        }
+
+        section {
+            padding: 100px 0
+        }
+
+        .alt-bg {
+            background: var(--card)
+        }
+
+        .dark {
+            background: var(--steel);
+            color: #fff
+        }
+
+        .dark .lead {
+            color: #c7cbd1
+        }
+
+        h2 {
+            font-size: clamp(2.1rem, 5vw, 3.4rem);
+            margin-bottom: 14px
+        }
+
+        .kicker {
+            color: var(--org);
+            font: 700 1rem 'Barlow Condensed';
+            letter-spacing: .14em;
+            text-transform: uppercase;
+            margin-bottom: 6px
+        }
+
+        .lead {
+            color: var(--mute);
+            max-width: 60ch;
+            margin-bottom: 46px;
+            font-size: 1.05rem
+        }
+
+        .grid {
+            display: grid;
+            gap: 22px;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr))
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-top: 4px solid var(--org);
+            overflow: hidden
+        }
+
+        .alt-bg .card {
+            background: var(--bg)
+        }
+
+        .dark .card {
+            background: #2a2e35;
+            border-color: #3a3f48;
+            border-top-color: var(--org)
+        }
+
+        .card .body {
+            padding: 22px
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 8px
+        }
+
+        .card p {
+            color: var(--mute);
+            font-size: .97rem
+        }
+
+        .dark .card p {
+            color: #c7cbd1
+        }
+
+        .price {
+            margin-top: 12px;
+            font-weight: 600;
+            color: var(--org)
+        }
+
+        .pic {
+            aspect-ratio: 4/3;
+            width: 100%;
+            object-fit: cover;
+            display: flex;
+            align-items: flex-end;
+            padding: 14px;
+            color: #fff;
+            font-weight: 600;
+            font-size: .92rem;
+            letter-spacing: .02em
+        }
+
+        .p0 {
+            background: repeating-linear-gradient(0deg, #3a3f48 0 38px, #2f343b 38px 40px), #3a3f48
+        }
+
+        .p1 {
+            background: repeating-linear-gradient(90deg, #8a4a24 0 58px, #6e3a1b 58px 60px), #8a4a24
+        }
+
+        .p2 {
+            background: linear-gradient(160deg, #6b7280, #3b4048)
+        }
+
+        .p3 {
+            background: linear-gradient(135deg, #f58a4a, #d9560f)
+        }
+
+        .p4 {
+            background: repeating-linear-gradient(45deg, #4b5563 0 12px, #3f4753 12px 24px)
+        }
+
+        .p5 {
+            background: linear-gradient(180deg, #9aa3ad, #6c747e 70%, #4b5159)
+        }
+
+        .ico {
+            width: 48px;
+            height: 48px;
+            background: var(--org);
+            color: #fff;
+            display: grid;
+            place-items: center;
+            font: 700 1.3rem 'Barlow Condensed';
+            margin-bottom: 14px
+        }
+
+        .two {
+            display: grid;
+            gap: 50px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            align-items: center
+        }
+
+        .two p+p {
+            margin-top: 16px
+        }
+
+        .two .pic {
+            aspect-ratio: 4/5
+        }
+
+        .stats {
+            display: grid;
+            gap: 22px;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr))
+        }
+
+        .stat b {
+            font: 700 4rem 'Barlow Condensed';
+            display: block;
+            line-height: 1;
+            color: var(--org)
+        }
+
+        .stat span {
+            color: #c7cbd1
+        }
+
+        .steps {
+            counter-reset: s;
+            display: grid;
+            gap: 22px;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr))
+        }
+
+        .steps li {
+            list-style: none;
+            background: var(--bg);
+            padding: 26px;
+            border-left: 4px solid var(--org)
+        }
+
+        .steps li::before {
+            counter-increment: s;
+            content: "0" counter(s);
+            display: block;
+            font: 700 2.8rem 'Barlow Condensed';
+            color: var(--org);
+            line-height: 1;
+            margin-bottom: 8px
+        }
+
+        .steps b {
+            display: block;
+            font-size: 1.1rem;
+            margin-bottom: 6px
+        }
+
+        .steps span {
+            color: var(--mute);
+            font-size: .96rem
+        }
+
+        .filters {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 26px
+        }
+
+        .filters button {
+            font: 600 1rem 'Barlow';
+            padding: 9px 20px;
+            border: 2px solid var(--line);
+            background: var(--card);
+            color: var(--text);
+            cursor: pointer
+        }
+
+        .filters button[aria-pressed=true] {
+            background: var(--org);
+            border-color: var(--org);
+            color: #fff
+        }
+
+        .gal {
+            display: grid;
+            gap: 14px;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr))
+        }
+
+        .gal .pic {
+            aspect-ratio: 1
+        }
+
+        [hidden] {
+            display: none !important
+        }
+
+        .tt {
+            display: grid;
+            gap: 16px;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))
+        }
+
+        .tt a {
+            aspect-ratio: 9/16;
+            max-height: 420px;
+            position: relative;
+            display: flex;
+            align-items: flex-end;
+            padding: 16px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600
+        }
+
+        .tt a::before {
+            content: "▶";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background: #000a;
+            display: grid;
+            place-items: center;
+            font-size: 1.3rem
+        }
+
+        .calc {
+            background: var(--steel);
+            color: #fff;
+            padding: 34px;
+            display: grid;
+            gap: 18px;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            border-top: 6px solid var(--org)
+        }
+
+        .calc .full {
+            grid-column: 1/-1
+        }
+
+        .calc .out {
+            font: 700 2.8rem 'Barlow Condensed';
+            color: var(--org)
+        }
+
+        label {
+            display: grid;
+            gap: 6px;
+            font-size: .9rem
+        }
+
+        input,
+        select,
+        textarea {
+            font: inherit;
+            padding: 12px;
+            border: 1px solid var(--line);
+            background: var(--bg);
+            color: var(--text);
+            width: 100%;
+            border-radius: 2px
+        }
+
+        .calc select,
+        .calc input {
+            background: #2a2e35;
+            border-color: #3a3f48;
+            color: #fff
+        }
+
+        textarea {
+            min-height: 110px
+        }
+
+        blockquote {
+            background: var(--bg);
+            border-left: 5px solid var(--org);
+            padding: 26px
+        }
+
+        blockquote cite {
+            display: block;
+            margin-top: 12px;
+            color: var(--mute);
+            font-size: .9rem;
+            font-style: normal
+        }
+
+        .stars {
+            color: var(--org);
+            letter-spacing: 2px
+        }
+
+        details {
+            border-bottom: 1px solid var(--line);
+            padding: 20px 0;
+            max-width: 840px
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1.1rem
+        }
+
+        details p {
+            color: var(--mute);
+            margin-top: 10px
+        }
+
+        .areas {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px
+        }
+
+        .areas span {
+            border: 2px solid var(--line);
+            padding: 8px 18px;
+            background: var(--card);
+            font-weight: 500
+        }
+
+        .cta {
+            background: var(--org);
+            color: #fff;
+            text-align: center;
+            padding: 90px 0
+        }
+
+        .cta p {
+            max-width: 50ch;
+            margin: 0 auto 26px
+        }
+
+        .cta .btn {
+            background: var(--steel)
+        }
+
+        .form {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-top: 6px solid var(--org);
+            padding: 32px;
+            display: grid;
+            gap: 16px;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr))
+        }
+
+        .form .full {
+            grid-column: 1/-1
+        }
+
+        .info div {
+            padding: 14px 0;
+            border-bottom: 1px solid var(--line)
+        }
+
+        .info b {
+            display: block
+        }
+
+        .soc {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 20px
+        }
+
+        .soc a {
+            padding: 9px 16px;
+            background: var(--steel);
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 2px
+        }
+
+        .soc a:hover {
+            background: var(--org)
+        }
+
+        footer {
+            background: var(--steel);
+            color: #a1a6ae;
+            padding: 64px 0 100px
+        }
+
+        footer h3 {
+            color: #fff;
+            font-size: 1.2rem;
+            margin-bottom: 10px
+        }
+
+        footer .grid a {
+            display: block;
+            text-decoration: none;
+            padding: 3px 0
+        }
+
+        footer .grid {
+            margin-bottom: 30px
+        }
+
+        .wa {
+            position: fixed;
+            right: 16px;
+            bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+            z-index: 20;
+            background: #25d366;
+            color: #052;
+            font-weight: 700;
+            padding: 13px 20px;
+            border-radius: 40px;
+            text-decoration: none;
+            box-shadow: 0 6px 18px #0005
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            * {
+                scroll-behavior: auto
+            }
+        }
+
+
+        /* Stonebridge construction video gallery */
+        .tt.video-grid {
+            display: grid !important;
+            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+            gap: 28px !important;
+            margin-top: 30px;
+            width: 100%;
+            align-items: start;
+        }
+
+        .tt.video-grid .video-card {
+            display: block !important;
+            width: 100%;
+            min-width: 0;
+            margin: 0;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .tt.video-grid .video-thumb {
+            position: relative;
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            border-radius: 14px;
+            background: #292d30;
+        }
+
+        .tt.video-grid .video-thumb img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.35s ease;
+        }
+
+        .tt.video-grid .video-card:hover .video-thumb img {
+            transform: scale(1.04);
+        }
+
+        .tt.video-grid .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: grid;
+            place-items: center;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background: rgba(0, 0, 0, 0.78);
+            color: #fff;
+            font-size: 24px;
+        }
+
+        .tt.video-grid .video-card h3 {
+            display: block;
+            margin: 14px 0 0;
+            color: #fff;
+            font-size: 18px;
+            line-height: 1.4;
+            font-weight: 600;
+        }
+
+        .tt.video-grid .video-card:focus-visible {
+            outline: 2px solid #c7e66b;
+            outline-offset: 5px;
+        }
+
+        @media (max-width: 600px) {
+            .tt.video-grid {
+                grid-template-columns: 1fr !important;
+                gap: 24px !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <a class="logo" href="#home">Stone<i>bridge</i></a>
+            <nav aria-label="Main"><a href="#home">Home</a><a href="#services">Services</a><a
+                    href="#projects">Projects</a><a href="#about">About</a><a href="#estimate">Estimate</a><a
+                    href="#contact">Contact</a></nav>
+        </div>
+    </header>
+    <a class="wa" id="wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp us</a>
+
+    <main>
+        <!-- 1 HOME -->
+        <div class="page" id="p-home" data-title="Stonebridge Construction | Lagos">
+            <div class="hero">
+                <div class="wrap">
+                    <div>
+                        <h1>We build it right. <em>On time.</em></h1>
+                        <p>Licensed contractors for homes, offices and renovations in Lagos. Fixed quotes, weekly
+                            progress reports and a 12-month defects warranty.</p>
+                        <div class="btns"><a class="btn" href="#contact">Get a free quote</a><a class="btn ghost"
+                                href="#projects">See our projects</a></div>
+                    </div>
+                    <img class="pic"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEK0ol-GMLGmlA3v8SW9hwo5mtuUhnueNZXIe8NeI6Uw&s=10"
+                        alt="Site photo" loading="lazy">
+                </div>
+            </div>
+            <div class="stripe"></div>
+            <section class="alt-bg">
+                <div class="wrap">
+                    <div class="kicker">What we build</div>
+                    <h2>Services</h2>
+                    <p class="lead">One company from foundation to finishing, so you deal with one contract and one
+                        team.</p>
+                    <div class="grid" data-r="services"></div>
+                </div>
+            </section>
+            <section class="dark">
+                <div class="wrap">
+                    <div class="stats" data-r="stats"></div>
+                </div>
+            </section>
+            <section>
+                <div class="wrap">
+                    <div class="kicker">Why Stonebridge</div>
+                    <h2>Built on trust</h2>
+                    <p class="lead">Most building disputes come from delays and surprise costs. We designed our company
+                        to avoid both.</p>
+                    <div class="grid" data-r="why"></div>
+                </div>
+            </section>
+            <section class="alt-bg">
+                <div class="wrap">
+                    <div class="kicker">How we work</div>
+                    <h2>From first call to handover</h2>
+                    <p class="lead">Six clear stages, each with a written sign-off.</p>
+                    <ol class="steps" data-r="steps"></ol>
+                </div>
+            </section>
+            <section>
+                <div class="wrap">
+                    <div class="kicker">Portfolio</div>
+                    <h2>Recent projects</h2>
+                    <p class="lead">A selection of work completed in the last 24 months.</p>
+                    <div class="gal" data-r="gal6"></div>
+                    <div style="margin-top:30px"><a class="btn" href="#projects">View all projects</a></div>
+                </div>
+            </section>
+            <section class="dark">
+                <div class="wrap">
+                    <div class="kicker">On TikTok</div>
+                    <h2>Watch us on site</h2>
+                    <p class="lead">Follow our daily progress videos, site walkthroughs and finished handovers.</p>
+                    <div class="tt video-grid">
+
+                        <a class="video-card" href="https://www.tiktok.com/@yourcompany" target="_blank"
+                            rel="noopener noreferrer">
+                            <div class="video-thumb">
+                                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80"
+                                    alt="Construction foundation work">
+                                <span class="play-button">▶</span>
+                            </div>
+                            <h3>Foundation pour day</h3>
+                        </a>
+
+                        <a class="video-card" href="https://www.tiktok.com/@yourcompany" target="_blank"
+                            rel="noopener noreferrer">
+                            <div class="video-thumb">
+                                <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80"
+                                    alt="Building construction in progress">
+                                <span class="play-button">▶</span>
+                            </div>
+                            <h3>Roof going up in 3 days</h3>
+                        </a>
+
+                        <a class="video-card" href="https://www.tiktok.com/@yourcompany" target="_blank"
+                            rel="noopener noreferrer">
+                            <div class="video-thumb">
+                                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80"
+                                    alt="Finished kitchen interior">
+                                <span class="play-button">▶</span>
+                            </div>
+                            <h3>Before and after: kitchen</h3>
+                        </a>
+
+                        <a class="video-card" href="https://www.tiktok.com/@yourcompany" target="_blank"
+                            rel="noopener noreferrer">
+                            <div class="video-thumb">
+                                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+                                    alt="Completed modern house">
+                                <span class="play-button">▶</span>
+                            </div>
+                            <h3>Client handover reaction</h3>
+                        </a>
+
+                    </div>
+                </div>
+            </section>
+            <section>
+                <div class="wrap">
+                    <div class="kicker">Clients</div>
+                    <h2>What our clients say</h2>
+                    <p class="lead">Replace these with real reviews before you launch.</p>
+                    <div class="grid" data-r="reviews"></div>
+                </div>
+            </section>
+            <section class="alt-bg">
+                <div class="wrap">
+                    <div class="kicker">Equipment</div>
+                    <h2>Our own tools and machines</h2>
+                    <p class="lead">We own our core equipment, so we are not delayed waiting on hire companies.</p>
+                    <div class="grid" data-r="equip"></div>
+                </div>
+            </section>
+            <section>
+                <div class="wrap">
+                    <div class="kicker">Coverage</div>
+                    <h2>Where we work</h2>
+                    <p class="lead">Teams on site across Lagos and Ogun.</p>
+                    <div class="areas" data-r="areas"></div>
+                </div>
+            </section>
+            <section class="alt-bg">
+                <div class="wrap">
+                    <div class="kicker">FAQ</div>
+                    <h2>Common questions</h2>
+                    <div data-r="faqs"></div>
+                </div>
+            </section>
+            <section>
+                <div class="wrap">
+                    <div class="kicker">Advice</div>
+                    <h2>Building tips</h2>
+                    <p class="lead">Short guides before you start your project.</p>
+                    <div class="grid" data-r="tips"></div>
+                </div>
+            </section>
+            <div class="cta">
+                <div class="wrap">
+                    <h2>Planning a project?</h2>
+                    <p>Send us your plan or a photo of the site. We give you a fixed quote within 3 days.</p><a
+                        class="btn" href="#contact">Get a free quote</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2 SERVICES -->
+        <div class="page" id="p-services" data-title="Services | Stonebridge Construction">
+            <div class="top">
+                <div class="wrap">
+                    <h1>Our services</h1>
+                    <p>Residential and commercial construction, renovation and finishing under one contract.</p>
+                </div>
+            </div>
+            <section>
+                <div class="wrap">
+                    <div class="grid" data-r="services"></div>
+                </div>
+            </section>
+            <section class="alt-bg">
+                <div class="wrap">
+                    <div class="kicker">Materials</div>
+                    <h2>Materials we use</h2>
+                    <p class="lead">We buy from approved suppliers and keep receipts available to the client.</p>
+                    <div class="grid" data-r="mats"></div>
+                </div>
+            </section>
+            <section class="dark">
+                <div class="wrap">
+                    <div class="kicker">Safety</div>
+                    <h2>Safety on every site</h2>
+                    <p class="lead">Every worker has a helmet, boots and a site induction on day one.</p>
+                    <div class="grid" data-r="safety"></div>
+                </div>
+            </section>
+            <section>
+                <div class="wrap">
+                    <div class="kicker">Process</div>
+                    <h2>How a project runs</h2>
+                    <ol class="steps" data-r="steps"></ol>
+                </div>
+            </section>
+            <div class="cta">
+                <div class="wrap">
+                    <h2>Need something specific?</h2>
+                    <p>Tell us what you want built and we advise on cost and timing.</p><a class="btn"
+                        href="#contact">Talk to an engineer</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 PROJECTS -->
+        <div class="page" id="p-projects" data-title="Projects | Stonebridge Construction">
+            <div class="top">
+                <div class="wrap">
+                    <h1>Our projects</h1>
+                    <p>Completed homes, commercial buildings and renovations.</p>
+                </div>
+            </div>
+            <section>
+                <div class="wrap">
+                    <div class="filters" role="group" aria-label="Filter projects"><button data-f="all"
+                            aria-pressed="true">All</button><button data-f="residential"
+                            aria-pressed="false">Residential</button><button data-f="commercial"
+                            aria-pressed="false">Commercial</button><button data-f="renovation"
+                            aria-pressed="false">Renovation</button></div>
+                    <div class="gal" data-r="galall"></div>
+                </div>
+            </section>
+            <section class="alt-bg">
+                <div class="wrap">
+                    <div class="kicker">Case studies</div>
+                    <h2>Project stories</h2>
+                    <p class="lead">What the job was, what went wrong and how we finished it.</p>
+                    <div class="grid" data-r="cases"></div>
+                </div>
+            </section>
+            <section class="dark">
+                <div class="wrap">
+                    <h2>Watch the builds</h2>
+                    <div class="tt video-grid">
+
+                        <a class="video-card" href="https://www.tiktok.com/@yourcompany" target="_blank"
+                            rel="noopener noreferrer">
+                            <div class="video-thumb">
+                                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80"
+                                    alt="Construction foundation work">
+                                <span class="play-button">▶</span>
+                            </div>
+                            <h3>Foundation pour day</h3>
+                        </a>
+
+                        <a class="video-card" href="https://www.tiktok.com/@yourcompany" target="_blank"
+                            rel="noopener noreferrer">
+                            <div class="video-thumb">
+                                <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80"
+                                    alt="Building construction in progress">
+                                <span class="play-button">▶</span>
+                            </div>
+                            <h3>Roof going up in 3 days</h3>
+                        </a>
+
+                        <a class="video-card" href="https://www.tiktok.com/@yourcompany" target="_blank"
+                            rel="noopener noreferrer">
+                            <div class="video-thumb">
+                                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80"
+                                    alt="Finished kitchen interior">
+                                <span class="play-button">▶</span>
+                            </div>
+                            <h3>Before and after: kitchen</h3>
+                        </a>
+
+                        <a class="video-card" href="https://www.tiktok.com/@yourcompany" target="_blank"
+                            rel="noopener noreferrer">
+                            <div class="video-thumb">
+                                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+                                    alt="Completed modern house">
+                                <span class="play-button">▶</span>
+                            </div>
+                            <h3>Client handover reaction</h3>
+                        </a>
+
+                    </div>
+                </div>
+            </section>
+            <section>
+                <div class="wrap">
+                    <h2>Client reviews</h2>
+                    <div class="grid" data-r="reviews"></div>
+                </div>
+            </section>
+        </div>
+
+        <!-- 4 ABOUT -->
+        <div class="page" id="p-about" data-title="About | Stonebridge Construction">
+            <div class="top">
+                <div class="wrap">
+                    <h1>About Stonebridge</h1>
+                    <p>A Lagos construction company run by engineers.</p>
+                </div>
+            </div>
+            <section>
+                <div class="wrap">
+                    <div class="two">
+                        <div>
+                            <div class="kicker">Our story</div>
+                            <h2>Built one site at a time</h2>
+                            <p>Stonebridge was founded in 2011 by a civil engineer who got tired of seeing clients lose
+                                money to late and over-budget builds. He started with two bricklayers and a small
+                                renovation job in Surulere.</p>
+                            <p>Today we have 60 skilled workers, 6 site engineers and a head office team that handles
+                                quotes, procurement and client reports. Every project has a named site engineer you can
+                                call.</p>
+                            <p>We still follow the rule we started with: price the job properly, write it down and
+                                finish it on the date we promised.</p>
+                        </div>
+                        <img class="pic p2"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQapJYCgr18Xuuva78McXl3T3vAgfcY5DPlJQIgnfefCw&s"
+                            alt="Our founder" loading="lazy">
+                    </div>
+                </div>
+            </section>
+            <section class="dark">
+                <div class="wrap">
+                    <div class="stats" data-r="stats"></div>
+                </div>
+            </section>
+            <section>
+                <div class="wrap">
+                    <div class="kicker">Values</div>
+                    <h2>How we operate</h2>
+                    <div class="grid" data-r="values"></div>
+                </div>
+            </section>
+            <section class="alt-bg">
+                <div class="wrap">
+                    <div class="kicker">Leadership</div>
+                    <h2>Meet the team</h2>
+                    <p class="lead">The engineers and managers responsible for your project.</p>
+                    <div class="grid" data-r="team"></div>
+                </div>
+            </section>
+            <section>
+                <div class="wrap">
+                    <div class="kicker">History</div>
+                    <h2>Our journey</h2>
+                    <div class="grid" data-r="hist"></div>
+                </div>
+            </section>
+            <section class="alt-bg">
+                <div class="wrap">
+                    <div class="kicker">Credentials</div>
+                    <h2>Licensed and insured</h2>
+                    <div class="grid" data-r="certs"></div>
+                </div>
+            </section>
+            <div class="cta">
+                <div class="wrap">
+                    <h2>Work with a team you can call</h2>
+                    <p>Meet our engineer on your site and get a quote in 3 days.</p><a class="btn" href="#contact">Get a
+                        free quote</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5 ESTIMATE -->
+        <div class="page" id="p-estimate" data-title="Cost estimator | Stonebridge Construction">
+            <div class="top">
+                <div class="wrap">
+                    <h1>Cost estimator</h1>
+                    <p>Get a rough price range in seconds. A site visit gives the exact figure.</p>
+                </div>
+            </div>
+            <section>
+                <div class="wrap">
+                    <div class="calc">
+                        <label>Project type<select id="c-t">
+                                <option value="250000">New house build (per m²)</option>
+                                <option value="120000">Renovation (per m²)</option>
+                                <option value="25000">Roofing (per m²)</option>
+                                <option value="4500">Painting (per m²)</option>
+                                <option value="45000">Fence and gate (per metre)</option>
+                            </select></label>
+                        <label>Size (m² or metres)<input id="c-s" type="number" min="1" value="120"></label>
+                        <label>Finish level<select id="c-f">
+                                <option value="1">Standard</option>
+                                <option value="1.35">Premium</option>
+                                <option value="1.8">Luxury</option>
+                            </select></label>
+                        <div class="full">Estimated cost range<div class="out" id="c-out"></div><small>Excludes land,
+                                permits and furniture. Prices change with material costs.</small></div>
+                    </div>
+                </div>
+            </section>
+            <section class="alt-bg">
+                <div class="wrap">
+                    <div class="kicker">Payment</div>
+                    <h2>How payment works</h2>
+                    <p class="lead">Payments are tied to finished stages, so you never pay for work that has not been
+                        done.</p>
+                    <ol class="steps" data-r="pay"></ol>
+                </div>
+            </section>
+            <section>
+                <div class="wrap">
+                    <h2>Estimate questions</h2>
+                    <div data-r="faqs"></div>
+                </div>
+            </section>
+        </div>
+
+        <!-- 6 CONTACT -->
+        <div class="page" id="p-contact" data-title="Contact | Stonebridge Construction">
+            <div class="top">
+                <div class="wrap">
+                    <h1>Get a free quote</h1>
+                    <p>Fill in the form and it opens WhatsApp with your request ready to send.</p>
+                </div>
+            </div>
+            <section>
+                <div class="wrap">
+                    <div class="two" style="align-items:start">
+                        <form class="form" id="f">
+                            <label>Your name<input name="n" required autocomplete="name"></label>
+                            <label>Project type<select name="s" id="sel"></select></label>
+                            <label>Site location<input name="l" required placeholder="e.g. Ajah, Lagos"></label>
+                            <label>Budget range<select name="b">
+                                    <option>Under ₦10m</option>
+                                    <option>₦10m to ₦50m</option>
+                                    <option>₦50m to ₦150m</option>
+                                    <option>Above ₦150m</option>
+                                </select></label>
+                            <label class="full">Project details<textarea name="t"></textarea></label>
+                            <div class="full"><button class="btn" type="submit">Send on WhatsApp</button></div>
+                        </form>
+                        <div>
+                            <div class="info">
+                                <div><b>Head office</b>22 Example Avenue, Ikeja, Lagos</div>
+                                <div><b>Hours</b>Mon to Sat, 7am to 6pm</div>
+                                <div><b>Phone</b><a href="tel:+2349164230308">+234 916 423 0308</a></div>
+                                <div><b>Email</b>devinwithdaniel@gmail.com</div>
+                            </div>
+                            <div class="soc" data-r="social"></div>
+                            <iframe
+                                src="https://maps.google.com/maps?q=Victoria%20Island%2C%20Lagos%2C%20Nigeria&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                                width="100%" height="350" style="border:0; margin-top:26px; border-radius:16px;"
+                                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                                title="Stonebridge Construction location in Victoria Island, Lagos">
+                            </iframe>
+                        </div>
+                    </div>
+            </section>
+            <section class="alt-bg">
+                <div class="wrap">
+                    <h2>Before you contact us</h2>
+                    <div data-r="faqs"></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div class="grid">
+                <div>
+                    <h3>Stonebridge Construction</h3>22 Example Avenue, Ikeja, Lagos<br>Mon to Sat, 7am to 6pm<br><a
+                        href="tel:+2349164230308">+234 916 423 0308</a>
+                </div>
+                <div>
+                    <h3>Pages</h3><a href="#home">Home</a><a href="#services">Services</a><a
+                        href="#projects">Projects</a>
+                </div>
+                <div>
+                    <h3>Company</h3><a href="#about">About</a><a href="#estimate">Estimate</a><a
+                        href="#contact">Contact</a>
+                </div>
+                <div>
+                    <h3>Follow us</h3>
+                    <div class="soc" data-r="social"></div>
+                </div>
+            </div>© <span id="y"></span> Stonebridge Construction Ltd. Lagos, Nigeria.
+        </div>
+    </footer>
+
+    <script>
+        /* ===== EDIT HERE =====
+           WHATSAPP: number without + or spaces. Replace the three social links.
+           Put real photo paths in any img:"" field, e.g. img:"images/house1.jpg". Empty = placeholder tile. */
+        var WHATSAPP = "2349164230308";
+        var SOCIAL = [["WhatsApp", "https://wa.me/" + WHATSAPP], ["TikTok", "https://www.tiktok.com/@yourcompany"], ["Instagram", "https://www.instagram.com/yourcompany"], ["Facebook", "https://www.facebook.com/yourcompany"]];
+
+        var stats = [["14", "years in business"], ["180+", "projects completed"], ["60", "skilled workers"], ["12 mo", "defects warranty"]];
+        var services = [
+            {
+                n: "General construction",
+                d: "Full building from foundation to roof for homes and commercial premises.",
+                p: "Quote per project",
+                img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCfmDHrl5Kr4_TPH2GVq0whLeruH6fwTLQ_kU6PReKmg&s=10"
+            },
+            {
+                n: "Residential building",
+                d: "Bungalows, duplexes and estates built to your plan and approved drawings.",
+                p: "From ₦250,000/m²",
+                img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLWVnTPp6kp8bFu2c2-iFlfeZ5iooxM-dKjFc1SQewCw&s=10"
+            },
+            {
+                n: "Renovation and remodelling",
+                d: "Kitchens, bathrooms, extensions and full interior makeovers.",
+                p: "From ₦120,000/m²",
+                img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhhhYkbzyh1r4V5un7XvAB7WcJKHluIN4j2_z2BkWHqw&s=10"
+            },
+            {
+                n: "Roofing",
+                d: "Aluminium, stone-coated and tile roofing with a 10-year leak guarantee.",
+                p: "From ₦25,000/m²",
+                img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9JgFstnJkaO0TDcxAEFnuwkb6xJiNiioo9PJ0ZWv5rQ&s=10"
+            },
+            {
+                n: "Electrical and plumbing",
+                d: "Complete wiring, panels, borehole piping and drainage by certified artisans.",
+                p: "Quote per job",
+                img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkZQCR4Q6Kd8IHLeZC4wRdj6JOF1FYnFqROk18VRvGqg&s=10"
+            },
+            {
+                n: "Painting and finishing",
+                d: "POP ceilings, tiling, interior and exterior painting, screeding.",
+                p: "From ₦4,500/m²",
+                img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbFtPO-TfynxDKBhQixbRRyR-SajgyCKUnky2yaw3YqA&s=10"
+            },
+            {
+                n: "Fence and gate",
+                d: "Block, concrete and metal fences with automatic gate options.",
+                p: "From ₦45,000/m",
+                img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDgvDxUiksa2L0p1eGYHA-UEuEWRYTqOkNfgSD3E-CLA&s=10"
+            },
+            {
+                n: "Project management",
+                d: "We manage your own builders and report progress to you each week.",
+                p: "From 5% of cost",
+                img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4-dT6W6QUcnYaY-RkroTpKUh6DnOLeG9qn0_pXJWcbw&s=10"
+            }
+        ];
+        var why = [["✓", "Fixed quotes", "The price in the contract is the price you pay unless you change the plan."], ["▤", "Weekly reports", "Photos and a progress summary every Friday, by WhatsApp."], ["⏱", "Finish on time", "Delay penalties are written into every contract."], ["🛡", "Insured works", "Site and public liability cover on every project."], ["⚒", "Own equipment", "Mixers, scaffolding and vibrators are ours, so no hire delays."], ["★", "12-month warranty", "We fix defects for a year after handover at no cost."]];
+        var steps = [["Site visit", "Our engineer inspects the site and listens to your plan."], ["Design and quote", "Drawings, bill of quantities and a fixed price."], ["Contract", "A signed contract with stages, dates and payment terms."], ["Building", "A site engineer supervises daily. You get weekly reports."], ["Inspection", "You and our engineer walk through the finished work."], ["Handover", "Keys, documents and a 12-month warranty."]];
+        var gal = [
+            [
+                "Ikoyi duplex",
+                "residential",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_feIoxReb1Y-qm_RLR1rGPYb6ABXNjFD-CWiijKKR1w&s=10"
+            ],
+            [
+                "Ikoyi duplex",
+                "residential",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmdFMUhdurtz_Xqrd6sjRwz8Lk_ggvwb5-1ej_vmNwGQ&s=10"
+            ],
+            [
+                "Ikeja office block",
+                "commercial",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2o-jl0hIutg8sp4Rp1HuExzIx9bDdHrCzCEQBGCnbBw&s=10"
+            ],
+            [
+                "Surulere kitchen",
+                "renovation",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuKsWBPOnJHfz6l_mBlfJutJI_oE4nESqOcivpPUYu0A&s"
+            ],
+            [
+                "Ajah estate",
+                "residential",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmvdfQZCYM7aSpSzyp_2N7GMG5F2udturIwCp5hLijYA&s=10"
+            ],
+            [
+                "Yaba shopping plaza",
+                "commercial",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpKQIiZe7SCNblxMeHoEDi9aslS4-wiqFBOGpwZ0zaJw&s"
+            ],
+            ["Victoria Island penthouse", "renovation", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReMzl8PI_bRZKsKb_exX6YUgi7HttMOK4CZoqnGPsmUg&s=10"],
+            ["Magodo 5-bedroom", "residential", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJfufumnuQhY1pl2_S6uGjSN3Zg5IOx7lLzm7YXqgMdw&s=10"],
+            ["Oshodi warehouse", "commercial", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuwNwMExXRamXRfJdKWNMSZphkDX4juK_Ta7Kp3IC4Mg&s=10"],
+            ["Gbagada extension", "renovation", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpwThsY2z1gWL_PuYOta1e8Cs-yPzwgRxl3IHnaz7G-w&s=10"],
+            ["Ogudu apartment block", "commercial", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqL6qCCQnEbRENDkXdB78wsYkmY_pstbMJvWHHoBb2hw&s"],
+            ["Epe boundary wall", "residential", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVsgFoXCDYqAN7UyeVbakkx-iAgteAtsYrndRodQD4TA&s=10"],
+        ];
+        var tiktok = ["Foundation pour day", "Roof going up in 3 days", "Before and after: kitchen", "Client handover reaction"];
+        var reviews = [["They finished my duplex two weeks early and the weekly photo reports let me watch from abroad.", "Mr. Adeyemi, Ikoyi"], ["Quote matched the final bill exactly. I have never had that with another builder.", "Mrs. Obi, Lekki"], ["Our office building was built around our staff schedule. No complaints from tenants.", "Mr. Lawal, Ikeja"], ["They rebuilt my kitchen in 3 weeks. Clean, tidy and polite workers.", "Ngozi E., Surulere"], ["The engineer answered every call, even on Saturdays.", "Dr. Musa, Magodo"], ["Honest advice. They told me to renovate instead of rebuilding and saved me millions.", "Mr. Bassey, Gbagada"]];
+
+        var equip = [
+            {
+                n: "Concrete mixers",
+                d: "6 diesel mixers for foundations and slabs.",
+                img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsXUWtLLJi55HuFJXJMyC_tht4_BFdT_8E2Oqiey944A&s=10"
+            },
+
+            {
+                n: "Scaffolding",
+                d: "Steel scaffolding for up to 4 floors.",
+                img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm_WfQofWfKGkqpQ702RVfffeqa5qyOlaHdUVLDdDqmg&s=10"
+            },
+
+            {
+                n: "Vibrators and cutters",
+                d: "For strong, compact concrete and clean cuts.",
+                img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShLY0wh50VSRBjwlmBLD0GGZ_kY7zUnt58poKyTjkfXw&s"
+            },
+            {
+                n: "Delivery trucks",
+                d: "3 trucks move sand, granite and blocks.",
+                img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMagAbUcHB89qOREholHl2TuQIBoPQuYG5ZMz30Fr8vQ&s=10"
+            },
+            {
+                n: "Power tools",
+                d: "Drills, grinders and saws for finishing.",
+                img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROJgsOcoPA7fusuY1h16GZDE_qzGu6q5kBgpnCuez3HA&s=10"
+            },
+            {
+                n: "Surveying tools",
+                d: "Laser levels and total station for accurate setting out.",
+                img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQppPWQbvuK6iIQ5xPqcrxMCIFOOgsQ_JQn1qDF-knzoQ&s=10"
+            },
+        ];
+
+        var areas = ["Ikoyi", "Lekki", "Victoria Island", "Ajah", "Ikeja", "Magodo", "Surulere", "Yaba", "Gbagada", "Ogudu", "Epe", "Ibeju-Lekki", "Sagamu", "Ota"];
+        var faq = [["Do you work with approved drawings?", "Yes. We build from your architect's drawings or arrange approved drawings for you."], ["How long does a house take?", "A 4-bedroom duplex takes 8 to 10 months, depending on the finishing level."], ["How do I pay?", "In stages tied to finished work: 30% mobilisation, then payments at foundation, lintel, roof, plastering and handover."], ["Can you work with my own architect?", "Yes. We build to your architect's drawings and report to them if you wish."], ["Do you handle permits?", "We can process LASBCA approvals for an additional fee."], ["Who supervises the site?", "A named site engineer is on site every day and available by phone."], ["What if costs rise during the build?", "The price is fixed. Only changes you request affect it, and you approve them in writing first."], ["Do you offer a warranty?", "Yes, 12 months on workmanship from the date of handover."]];
+        var tips = [
+            [
+                "How to choose a contractor",
+                "Ask for three completed projects you can visit, a written quote and proof of insurance. Be careful of a price far below the others.",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNQd7mMneUByN1m-d9qoh-HSbhYLShfsgIR0fVkvnyTA&s=10"
+            ],
+            [
+                "Why you need a bill of quantities",
+                "It lists every material and quantity. It stops arguments later and lets you compare quotes fairly.",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfo2x6qdzikFNrbxsTeH51cGcnxa3pH9ESikBF6eljSA&s=10"
+            ],
+            [
+                "Plan for 10% extra budget",
+                "Even careful projects meet small changes. A 10% reserve means a surprise never stops the build.",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSblMODI5D9T5pTDQbGeIZJmAJ-hGLlfT03sR1QBdnFew&s=10"
+            ],
+            [
+                "Best time to build in Lagos",
+                "Start foundations in the dry season, from November to March, so rain does not delay concrete work.",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgJmHq5oJH9quyJ3e_ohnrOh58-p-jcpcvQUp8t0r7Yw&s=10"
+            ],
+            [
+                "Block or concrete?",
+                "Sandcrete is cheaper. Concrete block costs more but lasts longer in flood-prone areas.",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi3YF0wPGwWTAKOb3x1XrINStf26new5Ji_h9HmVR88g&s=10"
+            ],
+            [
+                "Inspect before you pay",
+                "Walk the site at each stage and check against the drawings before you release the next payment.",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5htv2F6J_HmPa3ELLsK9DQXH_76NZCD4T2Z4BoJVDaw&s"
+            ],
+        ];
+        var mats = [
+            [
+                "Cement and blocks",
+                "Dangote and BUA cement. Vibrated blocks with strength tests.",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlREYU0mFvM49PfU6i4FHOHxydt4zx-7lRKOEOmxweGw&s=10"
+            ],
+            ["Steel", "Approved reinforcement bars cut and bent on site.", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwkogA7y6d0D62p7vYSO9cg3ZkLLG7OY4YT81kyJji7w&s=10"],
+            ["Roofing sheets", "Long-span aluminium and stone-coated tiles.", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEGh5I2YYZ3tEYAAZC-QwtQbBkd1A3IKztOEvlvhU7MQ&s=10"],
+            ["Tiles", "Porcelain and ceramic from approved importers.", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9Ey9nVxbx4cCfKeVmViMuA7dSggZarUqU8kcYZnpjqg&s=10"],
+            ["Paint", "Dulux and Berger, 3 coats minimum.", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBI7deCoNBzuLSMIJEmUzufPWN9uLoDCqT9JfwaX10ag&s=10"],
+            ["Wiring", "Copper cable with certified breakers.", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFVnFLhKOhrwW0644PNoeHSA-AwTiKObNWBHGfYxR80g&s=10"]
+        ];
+        var safety = [["Site induction", "Every worker briefed on day one."], ["Protective gear", "Helmets, boots and gloves are compulsory."], ["Scaffold checks", "Inspected every morning before use."], ["First aid", "A kit and a trained person on every site."]];
+        var values = [["Honesty", "We say what the job costs and how long it takes."], ["Quality", "We redo any work that does not meet the drawings."], ["Safety", "No shortcuts. Every worker goes home safe."], ["Respect", "We keep your neighbourhood and your site clean."]];
+        var team = [
+            [
+                "Engr. Tayo A.",
+                "Founder and managing director",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQapJYCgr18Xuuva78McXl3T3vAgfcY5DPlJQIgnfefCw&s"
+            ],
+            [
+                "Engr. Grace O.",
+                "Head of projects",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgEVJPTmS6XnVs6I7UuNrudarY6mCjEi4w6tXE_Fk_Ew&s=10"
+            ],
+            [
+                "Mr. Ibrahim S.",
+                "Procurement manager",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8yEdzdQtvucYs8h1tqL18A0cxUVdgbm0w1UsuEhfMLw&s=10"
+            ],
+            [
+                "Mrs. Rita E.",
+                "Client relations",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB0134BBWLWfRsD7z54eJT89xd32G8VPkjpCXLdHhmhQ&s=10"
+            ]
+        ];
+        var hist = [["2011", "Founded with 2 bricklayers"], ["2014", "First 4-storey commercial building"], ["2017", "Opened our own block and fabrication yard"], ["2020", "Reached 100 completed projects"], ["2023", "Launched weekly client reports"], ["2026", "60 staff and 180+ projects"]];
+        var certs = [["COREN registered", "All project engineers registered with COREN."], ["CAC registered", "Registered company in Nigeria."], ["Insured", "Site and public liability cover."], ["LASBCA approved", "Approved to submit building plans in Lagos."]];
+        var cases = [
+            [
+                "4-bedroom duplex, Ikoyi",
+                "The client lived abroad and needed regular updates. We sent weekly photos and video calls, and finished 2 weeks before the contract date.",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfGBc31IirrkUbhSzGv3g8YKhf3j3CHVl_MLznmWHFUQ&s"
+            ],
+            [
+                "4-bedroom duplex, Ikoyi",
+                "The client lived abroad and needed regular updates. We sent weekly photos and video calls, and finished 2 weeks before the contract date.",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfiHDbkGibBFGVwodnALdJqtaTleRnF5mpg6iyHVKXzg&s=10"
+            ],
+        ];
+        var pay = [["30% mobilisation", "Buys materials and mobilises the team."], ["Foundation done", "Paid after inspection of the foundation."], ["Roof level", "Paid when the roof structure is complete."], ["Plastering", "Paid when walls are plastered."], ["Handover", "Final payment after you approve the finished building."]];
+
+        function $(s) { return document.querySelectorAll(s) }
+        function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c] }) }
+        function pic(l, img, i, c) { return img ? '<img class="pic" loading="lazy" src="' + esc(img) + '" alt="' + esc(l) + '">' : '<div class="pic p' + (i % 6) + '" role="img" aria-label="' + esc(l) + '"' + (c ? ' data-c="' + c + '"' : '') + '>' + esc(l) + '</div>' }
+        function card(l, d, i, x, img) { return '<article class="card">' + pic(l, img || "", i) + '<div class="body"><h3>' + l + '</h3><p>' + d + '</p>' + (x ? '<div class="price">' + x + '</div>' : '') + '</div></article>' }
+        function plain(a) { return a.map(function (h) { return '<div class="card"><div class="body"><h3>' + h[0] + '</h3><p>' + h[1] + '</p></div></div>' }).join("") }
+        var R = {
+            stats: stats.map(function (s) { return '<div class="stat"><b>' + s[0] + '</b><span>' + s[1] + '</span></div>' }).join(""),
+            services: services.map(function (s, i) { return card(s.n, s.d, i, s.p, s.img) }).join(""),
+            why: why.map(function (w) { return '<div class="card"><div class="body"><div class="ico">' + w[0] + '</div><h3>' + w[1] + '</h3><p>' + w[2] + '</p></div></div>' }).join(""),
+            steps: steps.map(function (s) { return '<li><b>' + s[0] + '</b><span>' + s[1] + '</span></li>' }).join(""),
+            pay: pay.map(function (s) { return '<li><b>' + s[0] + '</b><span>' + s[1] + '</span></li>' }).join(""),
+            gal6: gal.slice(0, 6).map(function (g, i) {
+                return pic(g[0], g[2] || "", i, g[1]);
+            }).join(""),
+            galall: gal.map(function (g, i) {
+                return pic(g[0], g[2] || "", i, g[1]);
+            }).join(""),
+            tiktok: tiktok.map(function (t, i) { return '<a class="p' + (i % 6) + '" href="' + SOCIAL[1][1] + '" target="_blank" rel="noopener">' + t + '</a>' }).join(""),
+            reviews: reviews.map(function (r) { return '<blockquote><div class="stars">★★★★★</div>' + r[0] + '<cite>' + r[1] + '</cite></blockquote>' }).join(""),
+
+            equip: equip.map(function (e, i) {
+                return card(e.n, e.d, i, "", e.img);
+            }).join(""),
+
+            mats: mats.map(function (e, i) {
+                return card(e[0], e[1], i, "", e[2]);
+            }).join(""),
+            areas: areas.map(function (a) { return '<span>' + a + '</span>' }).join(""),
+            faqs: faq.map(function (q) { return '<details><summary>' + q[0] + '</summary><p>' + q[1] + '</p></details>' }).join(""),
+            tips: tips.map(function (t, i) {
+                return card(t[0], t[1], i + 2, "", t[2]);
+            }).join(""),
+            safety: plain(safety), values: plain(values), hist: plain(hist), certs: plain(certs),
+            team: team.map(function (t, i) {
+                return card(t[0], t[1], i + 3, "", t[2] || "");
+            }).join(""),
+            cases: cases.map(function (c, i) {
+                return card(c[0], c[1], i + 4, "", c[2]);
+            }).join(""),
+            social: SOCIAL.map(function (s) { return '<a href="' + s[1] + '" target="_blank" rel="noopener">' + s[0] + '</a>' }).join("")
+        };
+        $("[data-r]").forEach(function (e) { e.innerHTML = R[e.dataset.r] });
+        $(".hero .pic,.two>.pic").forEach(function (e) { e.textContent = e.dataset.lbl });
+        document.getElementById("sel").innerHTML = services.map(function (s) { return '<option>' + s.n + '</option>' }).join("");
+        document.getElementById("y").textContent = new Date().getFullYear();
+        document.getElementById("wa").href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Hello, I'd like a quote for a building project.");
+
+        var names = ["home", "services", "projects", "about", "estimate", "contact"];
+        function route() {
+            var h = (location.hash || "").slice(1); if (names.indexOf(h) < 0) h = "home";
+            names.forEach(function (n) { document.getElementById("p-" + n).classList.toggle("on", n === h) });
+            $("nav a").forEach(function (a) { a.getAttribute("href") === "#" + h ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current") });
+            document.title = document.getElementById("p-" + h).dataset.title; window.scrollTo(0, 0);
+        }
+        window.addEventListener("hashchange", route); route();
+
+        $(".filters button").forEach(function (b) {
+            b.addEventListener("click", function () {
+                $(".filters button").forEach(function (x) { x.setAttribute("aria-pressed", x === b) });
+                $("#p-projects .gal .pic").forEach(function (p) { p.hidden = b.dataset.f !== "all" && p.dataset.c !== b.dataset.f });
+            })
+        });
+
+        function fmt(n) { return n >= 1e6 ? "₦" + (n / 1e6).toFixed(1) + "m" : "₦" + Math.round(n / 1000) + "k" }
+        function calc() {
+            var g = function (i) { return +document.getElementById(i).value };
+            var t = g("c-t") * Math.max(1, g("c-s")) * g("c-f");
+            document.getElementById("c-out").textContent = fmt(t * .9) + " to " + fmt(t * 1.1);
+        }
+        ["c-t", "c-s", "c-f"].forEach(function (i) { document.getElementById(i).addEventListener("input", calc) }); calc();
+
+        document.getElementById("f").addEventListener("submit", function (e) {
+            e.preventDefault(); var f = e.target;
+            var m = "Hello, I'm " + f.n.value + ". I need a quote for: " + f.s.value + " at " + f.l.value + ". Budget: " + f.b.value + "." + (f.t.value ? " Details: " + f.t.value : "");
+            window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(m), "_blank");
+        });
+    </script>
+</body>
+
+</html>
